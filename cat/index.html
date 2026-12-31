@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#300403">
+<meta name="robots" content="noindex,nofollow">
+<title>Cat Gundy · The Rouge Method</title>
+<style>
+@font-face{font-family:DM;src:url(../aubrey/dm-sans.woff)}
+@font-face{font-family:Display;src:url(../aubrey/cormorant-garamond.woff)}
+*{box-sizing:border-box}
+:root{color-scheme:dark;--edge:#300403;background:var(--edge);--cream:#fff7ee;--wine:#390708}
+body{font:1rem DM,sans-serif;background:var(--edge);color:var(--cream);margin:0}
+html,body{margin:0;padding:0;min-height:100%;overscroll-behavior-y:none}
+main{isolation:isolate;position:relative;min-height:100vh;min-height:100svh;min-height:100dvh;overflow:hidden;display:flex;flex-direction:column;justify-content:end;background:radial-gradient(ellipse 90% 50% at 0% 83%,#520b0b,transparent),radial-gradient(ellipse 75% 54% at 100% 67%,#50070e,transparent),linear-gradient(#300403 40%,#160204)}
+.portrait{position:absolute;z-index:-1;inset:0;overflow:hidden;-webkit-mask-image:linear-gradient(black 33%,#0009 46%,#0002 67%,transparent 88%);mask-image:linear-gradient(black 33%,#0009 46%,#0002 67%,transparent 88%)}
+.portrait img{position:absolute;width:max(108%,min(94svh,198vw));width:max(108%,min(94dvh,198vw));max-width:none;left:50%;transform:translate(-55%,-18%);top:10svh;top:10dvh}
+header{position:absolute;inset:max(25px,env(safe-area-inset-top)) 6% auto;display:flex;justify-content:space-between;align-items:center}
+a{color:inherit;text-decoration:none;font:inherit;display:flex;align-items:center;justify-content:center;cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background-color .2s,transform .2s}
+svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.45;stroke-linecap:round;stroke-linejoin:round}
+.glass{border:1px solid #fff4ec38;border-bottom-color:#fff4ec16;background:linear-gradient(130deg,#ffe8dc22,#ffeae605 94%);backdrop-filter:blur(17px);-webkit-backdrop-filter:blur(17px);box-shadow:inset 0 1px 0 #ffffff06}
+section{text-align:center;width:min(88%,495px);margin:0 auto;padding:clamp(225px,39svh,680px) 0 max(4.5svh,env(safe-area-inset-bottom),22px)}
+h1,h2,p{margin:0}
+h1{font:normal clamp(2.65rem,min(14.7vw,7.4svh),5rem)/1.06 Display,Georgia,serif;letter-spacing:-.04em;text-align:center}
+.role{font-size:clamp(.82rem,3.5vw,.98rem);line-height:1.5;letter-spacing:.005em;color:#ffece7e6;margin:11px auto clamp(21px,3.5svh,36px)}
+.save{border-radius:99px;height:56px;background:var(--cream);color:var(--wine);gap:10px;font-weight:normal;letter-spacing:-.02em;-webkit-text-stroke:.28px}
+.save svg{width:21px;height:21px;stroke-width:1.65}
+nav{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.tile{border-radius:21px;height:clamp(88px,12svh,110px);flex-direction:column;gap:10px;font-size:.925rem}
+.tile svg{width:25px;height:25px}
+.tile:last-child{background-image:linear-gradient(225deg,#fff0e61c,#ffeae606)}
+@media(hover:hover){.glass:hover{background-color:#fff3eb17;transform:translateY(-2px)}.save:hover{background:#ffe5df;transform:translateY(-2px)}}
+a:active{transform:scale(.975)}
+:focus-visible{outline:2px solid white;outline-offset:4px}
+@media(min-width:720px) and (min-aspect-ratio: 9/10){
+main{justify-content:center;align-items:flex-end;background:radial-gradient(ellipse at 83% 67%,#540c13,transparent 52%),linear-gradient(115deg,#300403 25%,#200103 78%)}
+header{inset:clamp(25px,5vh,64px) 4.5vw auto}
+.portrait{right:38%;-webkit-mask-image:linear-gradient(90deg,black 61%,transparent 100%);mask-image:linear-gradient(90deg,black 61%,transparent 100%)}
+.portrait img{left:46%;width:min(110svh,99vw);top:7%;transform:translate(-55%,-18%);-webkit-mask-image:linear-gradient(0deg,transparent,black 18% 93%,transparent);mask-image:linear-gradient(0deg,transparent,black 18% 93%,transparent)}
+section{margin:0 max(7vw,(50vw - 520px)/2) 0 0;width:min(39vw,520px);padding:75px 0 60px}
+h1{font-size:clamp(4.5rem,min(8.65vw,14vh),9.2rem);line-height:1.06;letter-spacing:-.044em}
+.role{margin:clamp(16px,2.3vh,28px) auto clamp(26px,4.7vh,50px);font-size:clamp(.85rem,1.34vw,1.12rem)}
+.save{height:60px}
+.tile{height:clamp(92px,13vh,130px);font-size:1rem}
+}
+@media(max-height:700px) and (min-width:720px){section{padding:44px 0 40px}h1{font-size:4.8rem}}
+@media(min-aspect-ratio: 3/2) and (min-width:720px){.portrait img{-webkit-mask-image:linear-gradient(90deg,transparent,black 21% 78%,transparent);mask-image:linear-gradient(90deg,transparent,black 21% 78%,transparent)}}
+@media(max-height:700px) and (max-width:719px){.portrait{-webkit-mask-image:linear-gradient(black 31%,#0005 50%,transparent 79%);mask-image:linear-gradient(black 31%,#0005 50%,transparent 79%)}}
+@media(prefers-reduced-motion:reduce){a{transition:none}}
+
+.monogram{display:block;width:clamp(56px,15vw,78px);aspect-ratio:1;background:#fff;-webkit-mask:url(../aubrey/rouge.png) center/contain no-repeat;mask:url(../aubrey/rouge.png) center/contain no-repeat}
+@media(min-width:720px) and (min-aspect-ratio:9/10){
+.monogram{width:clamp(70px,7.4vw,108px)}
+}
+@media(max-height:650px) and (max-width:719px){.tile{height:78px}.save{height:51px}.role{margin:9px auto 19px}}
+
+/* Match the page to the canvas behind Safari's changing toolbar areas. */
+main::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(to bottom,var(--edge) 0%,transparent 7%,transparent 87%,var(--edge) 100%)}
+@media(min-width:720px) and (min-aspect-ratio:9/10){
+  main::after{background:linear-gradient(to bottom,var(--edge),transparent 4%,transparent 94%,var(--edge))}
+}
+</style>
+</head>
+<body>
+<main>
+<div class="portrait"><img src="cat.jpg" alt="Cat Gundy" fetchpriority="high" /></div>
+<header><span class="monogram" role="img" aria-label="The Rouge Method"></span></header>
+<section aria-labelledby="name">
+<h1 id="name">Cat<br>Gundy</h1>
+<p class="role">Founder &amp; CEO</p>
+<a class="save" href="./Cat-Gundy.vcf?v=1" type="text/vcard"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7.5" r="4"/><path d="M2 20v-1.5A4.5 4.5 0 0 1 6.5 14h5a4.5 4.5 0 0 1 4.5 4.5V20m3-12v6m-3-3h6"/></svg>Save Contact</a>
+<nav aria-label="The Rouge Method">
+<a class="glass tile" href="https://therougemethod.com/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.4"/><ellipse cx="12" cy="12" rx="4.4" ry="9.4"/><path d="M2.6 12h18.8"/></svg>Website</a>
+<a class="glass tile" href="https://www.instagram.com/therougemethod/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.8" y="2.8" width="18.4" height="18.4" rx="5.1"/><circle cx="12" cy="12" r="4.4"/><circle cx="17.5" cy="6.65" r="1.2" stroke="none" fill="currentColor"/></svg>Instagram</a>
+</nav>
+</section>
+</main>
+
+</body></html>
+
